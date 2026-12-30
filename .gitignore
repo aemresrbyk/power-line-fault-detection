@@ -1,0 +1,29 @@
+# Competition data and everything made from it: signals, tables, scores, predictions
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.npy
+*.npz
+*.gz
+*.zip
+
+# Trained models
+*.pt
+*.pkl
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Credentials
+.env
+kaggle.json
+*credentials*.json
+
+# System
+.DS_Store
+
+# Private notes
+NEXT_STEPS.md
